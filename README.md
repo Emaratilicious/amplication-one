@@ -1,0 +1,2 @@
+# amplication-one
+test amplication
